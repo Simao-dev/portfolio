@@ -119,6 +119,43 @@ header {
     padding: 20px;
 }
 
+.header-extras{
+   
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 20px;
+}
+
+.header-extras a {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--texto-cinza);
+    position: relative;
+    padding: 5px 0;
+}
+
+.header-extras a:hover,
+.header-extras a.active {
+    color: var(--texto-branco);
+}
+
+.header-extras a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--cor-neon);
+    transition: var(--transition);
+}
+
+.header-extras a:hover::after {
+    width: 100%;
+}
+
 .logo {
     color: var(--texto-branco);
     font-family: var(--font-mono);
@@ -1466,11 +1503,22 @@ footer {
     text-align: center;
 }
 
-
-
-
 button:first-of-type { left: -20px; }
 button:last-of-type { right: -20px; }
+
+
+
+/*LOGIN AREA*/
+
+
+.section-login {
+    display: flex;
+    flex-direction: column;
+    padding: 140px 0 60px 0;
+    gap: 40px;
+    min-height: 85vh;
+}
+
 
 @media (max-width: 1024px) {
 

@@ -9,6 +9,8 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         projeto: resolve(__dirname, 'src/pages/projeto.html'),
+        login: resolve(__dirname, 'src/pages/login.html'),
+        admin: resolve(__dirname, 'src/pages/admin.html'), 
       },
     },
   },
