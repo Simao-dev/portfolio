@@ -34,7 +34,7 @@
     "id": 2,
     "nome": "Portal interno de chamados",
     "ano": 2024,
-    "status": "Em desenvolvimento",
+    "status": "Concluído",
     "imgPreview": "/assets/images/portal_de_chamados.png",
     "tecnologias": ["JavaScript", "HTML5", "CSS3", "Google apps script"],
     "descricao": "Um ecossistema robusto e responsivo desenvolvido para gerenciamento, monitoramento e automação de chamados técnicos. O sistema possui dois níveis de acesso (Administrador e Portal do Cliente), painel de métricas em tempo real e um motor de disparo automático para tarefas de rotina estruturadas.",
@@ -96,36 +96,53 @@
     },
   {
     "id": 4,
-    "nome": "Captura de seleção",
+    "nome": "PScode",
     "ano": 2025,
-    "status": "Concluído",
-    "imgPreview": "/assets/images/extensao.png",
+    "status": "Em desenvolvimento",
+    "imgPreview": "/assets/images/extensao/pscode.png",
     "tecnologias": ["JavaScript (Vanilla ES6+)","HTML5","CSS3","Manifest V3","Service Workers","Content Scripts","Message Passing API","jsQR","Canvas API","Bibliotecas de QR Code","Web Storage API"],
-    "descricao": "Extensão de Captura e geração de QR Code, Solução robusta construída sob a arquitetura moderna do Manifest V3, focada em produtividade e automação. O projeto resolve o desafio de processamento de imagem local integrado ao navegador, utilizando content scripts para manipulação dinâmica do DOM e service workers para o gerenciamento de eventos em segundo plano.",
-    "descricaoCarrossel": "Impressão de Seleção Extensão multifuncional para navegadores desenvolvida em Manifest V3 que otimiza o fluxo de captura de dados e automação logística. A ferramenta permite que o usuário selecione áreas específicas da tela para realizar capturas de imagem e decodificar QR Codes em tempo real diretamente no navegador, sem a necessidade de downloads externos. Conta também com um módulo dinâmico para geração de etiquetas (EAN-8 e Code 128) e uma interface responsiva com suporte a Dark/Light mode baseada em armazenamento local. Tecnologias: JavaScript, HTML5, CSS3, Chrome Extensions API (Manifest V3), jsQR.",
+    "descricao": "A extensão Pscode é uma ferramenta multifuncional poderosa que centraliza utilidades essenciais do dia a dia. Ela permite que você interaja com o conteúdo visual da sua página de maneira rápida e eficiente, sem a necessidade de softwares externos ou downloads adicionais.",
+    "descricaoCarrossel": "Pscode Extensão multifuncional para navegadores desenvolvida em Manifest V3 que otimiza o fluxo de captura de dados e automação logística. A ferramenta permite que o usuário selecione áreas específicas da tela para realizar capturas de imagem e decodificar QR Codes e códigos de barras em tempo real diretamente no navegador, sem a necessidade de downloads externos. É uma interface responsiva com suporte a Dark/Light mode baseada em armazenamento local.",
     "link": "https://github.com/Simao-dev/Extensao/blob/main/README.md",
     "linkoProjeto": "https://chromewebstore.google.com/detail/impress%C3%A3o-de-sele%C3%A7%C3%A3o/mjjoaclebojlgiakglfpnnpjlcpndghe?hl=pt-br",
     "galeriaCarrossel": [
-      "/assets/images/extensao/1.png",
+      "/assets/images/extensao/pscode.png",
       "/assets/images/extensao/2.png",
       "/assets/images/extensao/3.png",
-      "/assets/images/extensao/4.png",
-      "/assets/images/extensao/5.png"
+      "/assets/images/extensao/4.png"
     ],
     "funcionalidadesCarrossel": [
-      "Seleção de Área Personalizada",
-      "Processamento Local de Imagem",
-      "Visualização Prévia",
-      "Leitura de QR Code via Tela",
-      "Geração de Códigos de Barras",
-      "Formatação de Labels",
-      "Integração com Hardware Local",
-      "Fluxo de Automação",
-      "Menu Popup Intuitivo",
-      "Alternância de Temas",
-      "Persistência de Preferências",
-      "Estrutura Manifest V3",
-      "Service Workers"
+      "Impressão e Captura de Área da Tela",
+      "Leitura de QR Code em Qualquer Página",
+      "Leitura de Código de Barras da Tela",
+      "Gerador de QR Code",
+      "Gerador de Código de Barras",
+      "Personalização de Temas"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Controle financeiro pessoal",
+    "ano": 2026,
+    "status": "Em desenvolvimento",
+    "imgPreview": "/assets/images/financas/1.png",
+    "tecnologias": ["HTML5"," CSS3", "JavaScript (ES6+)", "Chart.js" , "Google Apps Script" , "Google Sheets"],
+    "descricao": "Finança é uma aplicação web Full-Stack (SPA) de gestão financeira pessoal construída com HTML, CSS, JavaScript e Google Apps Script, utilizando o Google Sheets como banco de dados. Oferece controle de contas e cartões, parcelas futuras automáticas (1/N), metas, gráficos interativos com Chart.js, modo escuro/claro e máscara de privacidade.",
+    "descricaoCarrossel": "Desenvolvi o Finança, um sistema web Full-Stack serverless em formato de SPA (Single Page Application) para centralizar e automatizar o controle financeiro pessoal sem custos de hospedagem. A interface responsiva conta com tema escuro/claro, máscaras de privacidade e gráficos dinâmicos via Chart.js para acompanhar patrimônio, fluxo de caixa e teto de gastos. No back-end (Google Apps Script + Google Sheets), implementei regras de negócio para gestão de contas, cartões de crédito, metas e compras parceladas (1/N), além de gatilhos automáticos (triggers) que consolidam faturas e processam a baixa de parcelas mensalmente.",
+    "link": "https://github.com/Simao-dev/financas_google_sheets/blob/main/Readme.md",
+    "linkoProjeto": "https://github.com/Simao-dev/financas_google_sheets/blob/main/Readme.md",
+    "galeriaCarrossel": [
+      "/assets/images/financas/1.png",
+      "/assets/images/financas/2.png",
+      "/assets/images/financas/3.png"
+    ],
+    "funcionalidadesCarrossel": [
+      "Gestão de Contas e Cartões de Crédito",
+      "Controle de Compras Parceladas (1/N",
+      "Orçamentos e Teto de Gastos",
+      "Metas de Economia",
+      "Visualização de Dados Interativa",
+      "Experiência de Uso Personalizada"
     ]
   }
 ]
