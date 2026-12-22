@@ -1,4 +1,5 @@
 import { buscarProjetos, buscarProjetoPorId } from './services/projectService.js';
+const BASE_URL = import.meta.env.BASE_URL;
 
 
 document.addEventListener("DOMContentLoaded", async () =>{
@@ -45,7 +46,7 @@ function renderizarPaginaProjetos(pagina) {
 
     // Mapeamento dos elementos da galeria, funcionalidades e tecnologias
     const galeriaHTML = pagina.galeriaCarrossel ? pagina.galeriaCarrossel.map(imgSrc => `
-        <img class="slide" src="${imgSrc}" alt="Imagem do projeto ${pagina.Nome}">
+        <img class="slide" src="${imgSrc}" alt="Imagem do projeto ${pagina.nome}">
     `).join('') : '';
 
     const funcionalidadesHTML = pagina.funcionalidadesCarrossel ? pagina.funcionalidadesCarrossel.map(func => `
@@ -141,7 +142,7 @@ function renderizarProjetos(listaProjetos) {
 
     const htmlCards = listaProjetos.map(projeto =>{
         return`
-        <div class="projeto-card" onclick="window.location.href='/src/pages/projeto.html?id=${projeto.id}'">
+        <div class="projeto-card" onclick="window.location.href='${BASE_URL}src/pages/projeto.html?id=${projeto.id}'">
                 <div class="projeto-preview preview-financeai">
                     <img src="${projeto.imgPreview}" alt="${projeto.nome}" class="projeto-overlay-icon">
                     <div class="projeto-overlay"></div>
@@ -149,7 +150,7 @@ function renderizarProjetos(listaProjetos) {
                 <div class="projeto-info">
                     <div class="projeto-titulo-linha">
                         <h3>${projeto.nome}</h3>
-                        <a href="./projeto.html?id=${projeto.id}" class="projeto-link-icon" aria-label="Acessar ${projeto.nome}">
+                        <a href="${BASE_URL}src/pages/projeto.html?id=${projeto.id}" class="projeto-link-icon" aria-label="Acessar ${projeto.nome}">
                             <i class="bi bi-arrow-right-circle"></i>
                         </a>
                     </div>
@@ -166,7 +167,7 @@ function renderizarProjetos(listaProjetos) {
 }
 
 //INICIALIZAÇÃO CONTROLADA
- document.addEventListener("DOMContentLoaded", async () => {
+ /*document.addEventListener("DOMContentLoaded", async () => {
     const isPaginaProjeto = window.location.pathname.includes("projeto.html");
     const gridProjetos =  document.getElementById("projetos-grid");
 
@@ -189,7 +190,7 @@ function renderizarProjetos(listaProjetos) {
          renderizarPaginaProjetos(dadoProjeto);
      }
  });
-
+*/
 // --- GERENCIAMENTO DE TEMA (DARK/LIGHT) ---
 const themeToggle = document.getElementById('theme-toggle');
 const currentTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
@@ -306,6 +307,6 @@ function paginaNaoEcontrada (){
 
     // Se o projeto existe, garante que o erro fica oculto e o projeto visível
     if(container) container.classList.add('hidden');
-    if(containerErro) containerErro.classList.add('hidden');
+    if(containerErro) containerErro.classList.remove('hidden');
 }
 
