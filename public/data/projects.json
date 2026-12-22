@@ -1,0 +1,148 @@
+[
+  {
+    "id": 1,
+    "nome": "Treino.app",
+    "ano": 2026,
+    "status": "Em Desenvolvimento",
+     "imgPreview": "/assets/images/treino.png",
+    "tecnologias": ["React Native", "JavaScript", "Expo", "Tailwind CSS"],
+    "descricao": "Aplicativo de treino focado para o personal trainer e o aluno mais avançado,onde é possivel criar treinos personalizados e fazer acompanhamento.",
+    "descricaoCarrossel": "O Treino.app é um aplicativo mobile focado em alta performance e autonomia para a gestão de treinos e evolução física. O projeto foi concebido utilizando a metodologia de MVP (Minimum Viable Product) e a abordagem de desenvolvimento offline-first, onde toda a persistência de dados (perfil, rotinas de treino e avaliações) é feita localmente no dispositivo. Isso garante uma aplicação extremamente rápida, que funciona perfeitamente sem internet e reduz os custos iniciais de infraestrutura de nuvem.",
+    "link": "https://github.com/Simao-dev/treino.app/blob/master/README.md",
+    "linkoProjeto": "https://github.com/Simao-dev/treino.app",
+    "galeriaCarrossel": [
+      "/assets/images/treino/Criar treino.png",
+      "/assets/images/treino/exibir treino.png",
+      "/assets/images/treino/inicio_treino.png",
+      "/assets/images/treino/login_treino.png",
+      "/assets/images/treino/pagina_de_treino.png"
+    ],
+        "funcionalidadesCarrossel": [
+      "Cadastro e Login Convencional",
+      "Gerenciamento de Perfil",
+      "Persistência Local de Dados",
+      "Criação de Rotinas",
+      "Edição e Customização",
+      "Exclusão de Treinos",
+      "Rastreamento de Execução",
+      "Registro Antropométrico",
+      "Histórico de Evolução",
+      "Funcionamento Offline-First"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Portal interno de chamados",
+    "ano": 2024,
+    "status": "Concluído",
+    "imgPreview": "/assets/images/portal_de_chamados.png",
+    "tecnologias": ["JavaScript", "HTML5", "CSS3", "Google apps script"],
+    "descricao": "Um ecossistema robusto e responsivo desenvolvido para gerenciamento, monitoramento e automação de chamados técnicos. O sistema possui dois níveis de acesso (Administrador e Portal do Cliente), painel de métricas em tempo real e um motor de disparo automático para tarefas de rotina estruturadas.",
+    "descricaoCarrossel": "Portal do Cliente: Área restrita para usuários comuns abrirem solicitações de requisição e acompanharem o histórico de seus chamados em tempo real de forma isolada. Atendimento Administrativo: Interface para triagem de chamados,alteração de status e registro de atendimentos (como solicitações recebidas via telefone).Painel de Métricas Dinâmico: Gráficos de progresso em anel (progress-ring) integrados à biblioteca Flatpickr para análise de volumetria por intervalo de datas personalizado. Motor de Rotinas Automáticas: Agendamento de tarefas diárias ou mensais que geram chamados automaticamente na planilha principal baseados na sessão do usuário responsável. Responsividade Ultra-Rígida: Layout adaptável otimizado tanto para desktops quanto para dispositivos móveis (visual slim compacto estilo Android).",
+    "link": "https://github.com/Simao-dev/portal-de-chamados/blob/main/README.md",
+    "linkoProjeto": "https://github.com/Simao-dev/portal-de-chamados",
+    "galeriaCarrossel": [
+      "/assets/images/portalChamados/1.png",
+      "/assets/images/portalChamados/2.png",
+      "/assets/images/portalChamados/3.png",
+      "/assets/images/portalChamados/4.png",
+      "/assets/images/portalChamados/5.png"
+    ],
+    "funcionalidadesCarrossel": [
+      "Validação de Credenciais",
+      "Controle Dinâmico de Sessão",
+      "Restrição Automática de Escopo",
+      "Abertura de Requisições",
+      "Histórico Filtrado e Isolado",
+      "Triagem de Ocorrências",
+      "Lista Relacional Dinâmica",
+      "Atualização Rápida por Clique",
+      "Busca Direta no Banco",
+      "Destravamento Ativo para Edição",
+      "Filtro de Período Cronológico",
+      "Cálculo Estatístico Automatizado",
+      "Controle de Colaboradores",
+      "Campos Condicionais Dinâmicos",
+      "Remoção de Contas",
+      "Programação de Gatilhos",
+      "Badges em Tempo Real"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "SISTEMA DE CONTROLE DE FARDAMENTOS",
+    "ano": 2024,
+    "status": "Concluído",
+    "imgPreview": "/assets/images/controle_de_fardamentos.PNG",
+    "tecnologias": ["JavaScript", "HTML5", "CSS3", "Google apps script"],
+    "descricao": "Este projeto é um sistema de controle de estoque e movimentação de ativos desenvolvido em Google Apps Script. O objetivo é digitalizar o registro de entradas e saídas, eliminando o uso de papel e agilizando a consulta de informações para colaboradores e gestores.",
+    "descricaoCarrossel": " O Gerenciador de Ativos é um sistema web customizado para controle de estoque e movimentação de ferramentas, EPIs (Equipamentos de Proteção Individual) e fardamentos. Desenvolvido para rodar totalmente na nuvem dentro do ecossistema Google, o projeto elimina o uso de formulários em papel, agiliza a consulta de informações para gestores e automatiza o fluxo de entrega e devolução de materiais.O grande diferencial técnico é a arquitetura Serverless utilizando o Google Workspace, transformando o Google Planilhas em um banco de dados relacional e o Google Apps Script em uma potente API de Backend.",
+    "link": "https://github.com/Simao-dev/gerenciador-de-ativos/blob/main/README.md",
+    "linkoProjeto": "https://github.com/Simao-dev/gerenciador-de-ativos",
+    "galeriaCarrossel": [
+      "/assets/images/ativos/1.png",
+      "/assets/images/ativos/2.png",
+      "/assets/images/ativos/3.png",
+      "/assets/images/ativos/4.png",
+      "/assets/images/ativos/5.png"
+    ],
+    "funcionalidadesCarrossel": [
+      "Dashboard em Tempo Real",
+      "Fluxo Inteligente de Retiradas",
+      "Módulo de Higienização de EPIs",
+      "Gestão de Colaboradores",
+      "Relatórios Automatizados"
+    ]
+    },
+  {
+    "id": 4,
+    "nome": "PScode",
+    "ano": 2025,
+    "status": "Em desenvolvimento",
+    "imgPreview": "/assets/images/extensao/pscode.png",
+    "tecnologias": ["JavaScript (Vanilla ES6+)","HTML5","CSS3","Manifest V3","Service Workers","Content Scripts","Message Passing API","jsQR","Canvas API","Bibliotecas de QR Code","Web Storage API"],
+    "descricao": "A extensão Pscode é uma ferramenta multifuncional poderosa que centraliza utilidades essenciais do dia a dia. Ela permite que você interaja com o conteúdo visual da sua página de maneira rápida e eficiente, sem a necessidade de softwares externos ou downloads adicionais.",
+    "descricaoCarrossel": "Pscode Extensão multifuncional para navegadores desenvolvida em Manifest V3 que otimiza o fluxo de captura de dados e automação logística. A ferramenta permite que o usuário selecione áreas específicas da tela para realizar capturas de imagem e decodificar QR Codes e códigos de barras em tempo real diretamente no navegador, sem a necessidade de downloads externos. É uma interface responsiva com suporte a Dark/Light mode baseada em armazenamento local.",
+    "link": "https://github.com/Simao-dev/Extensao/blob/main/README.md",
+    "linkoProjeto": "https://chromewebstore.google.com/detail/impress%C3%A3o-de-sele%C3%A7%C3%A3o/mjjoaclebojlgiakglfpnnpjlcpndghe?hl=pt-br",
+    "galeriaCarrossel": [
+      "/assets/images/extensao/pscode.png",
+      "/assets/images/extensao/2.png",
+      "/assets/images/extensao/3.png",
+      "/assets/images/extensao/4.png"
+    ],
+    "funcionalidadesCarrossel": [
+      "Impressão e Captura de Área da Tela",
+      "Leitura de QR Code em Qualquer Página",
+      "Leitura de Código de Barras da Tela",
+      "Gerador de QR Code",
+      "Gerador de Código de Barras",
+      "Personalização de Temas"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Controle financeiro pessoal",
+    "ano": 2026,
+    "status": "Em desenvolvimento",
+    "imgPreview": "/assets/images/financas/1.png",
+    "tecnologias": ["HTML5"," CSS3", "JavaScript (ES6+)", "Chart.js" , "Google Apps Script" , "Google Sheets"],
+    "descricao": "Finança é uma aplicação web Full-Stack (SPA) de gestão financeira pessoal construída com HTML, CSS, JavaScript e Google Apps Script, utilizando o Google Sheets como banco de dados. Oferece controle de contas e cartões, parcelas futuras automáticas (1/N), metas, gráficos interativos com Chart.js, modo escuro/claro e máscara de privacidade.",
+    "descricaoCarrossel": "Desenvolvi o Finança, um sistema web Full-Stack serverless em formato de SPA (Single Page Application) para centralizar e automatizar o controle financeiro pessoal sem custos de hospedagem. A interface responsiva conta com tema escuro/claro, máscaras de privacidade e gráficos dinâmicos via Chart.js para acompanhar patrimônio, fluxo de caixa e teto de gastos. No back-end (Google Apps Script + Google Sheets), implementei regras de negócio para gestão de contas, cartões de crédito, metas e compras parceladas (1/N), além de gatilhos automáticos (triggers) que consolidam faturas e processam a baixa de parcelas mensalmente.",
+    "link": "https://github.com/Simao-dev/financas_google_sheets/blob/main/Readme.md",
+    "linkoProjeto": "https://github.com/Simao-dev/financas_google_sheets/blob/main/Readme.md",
+    "galeriaCarrossel": [
+      "/assets/images/financas/1.png",
+      "/assets/images/financas/2.png",
+      "/assets/images/financas/3.png"
+    ],
+    "funcionalidadesCarrossel": [
+      "Gestão de Contas e Cartões de Crédito",
+      "Controle de Compras Parceladas (1/N",
+      "Orçamentos e Teto de Gastos",
+      "Metas de Economia",
+      "Visualização de Dados Interativa",
+      "Experiência de Uso Personalizada"
+    ]
+  }
+]
